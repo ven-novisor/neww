@@ -1,0 +1,14 @@
+div {
+  background-color: hsl(0, 100%, 58%);
+  width: 100px;
+  height: 100px;
+  display: inline-block;
+}
+
+span {
+  color: white;
+  background-color: hsl(240, 60%, 52%);
+  width: 100px;
+  height: 100px;
+  display: inline;
+}

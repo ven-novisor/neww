@@ -1,0 +1,32 @@
+.icons {
+  text-align: center;
+}
+
+.icons a {
+    margin-right: 20px;
+  text-decoration: none;
+}
+.fa-solid.fa-house.fa-5x {
+  color: hsl(0, 0%, 66%);
+}
+.fa-solid.fa-house.fa-5x:hover {
+  color: hsl(0, 0%, 77%);
+}
+.fa-brands.fa-twitter.fa-5x {
+  color: hsl(210, 80%, 60%);
+}
+.fa-brands.fa-twitter.fa-5x:hover {
+  color: hsl(210, 79%, 52%);
+}
+.fa-brands.fa-youtube.fa-5x {
+  color: hsl(0, 100%, 50%);
+}
+.fa-brands.fa-youtube.fa-5x:hover {
+  color: hsl(0, 100%, 62%);
+}
+.fa-brands.fa-apple.fa-5x {
+  color: hsl(0, 0%, 0%);
+}
+.fa-brands.fa-apple.fa-5x:hover {
+  color: hsl(0, 1%, 32%);
+}

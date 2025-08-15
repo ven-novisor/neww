@@ -1,0 +1,19 @@
+/*li:hover {
+    background-color: hsl(60, 100%, 50%);
+}
+li:not(:hover) {
+    background-color: hsl(60, 2%, 66%);
+}
+
+li:nth-child(odd){
+    background-color: hsl(60, 100%, 50%);
+}*/
+
+#greeting p {
+    background-color: hsl(215, 76%, 73%);
+    padding: 10px;
+    display: none;
+}
+#greeting:hover p {
+    display: block;
+}
